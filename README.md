@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Beauty n Fashion (Portfolio Demo)
 
 A sanitized, portfolio-safe demo copy of an existing online shop project (HTML/CSS/JS + original Firebase-based architecture converted for demo). 
@@ -45,3 +46,7 @@ Open `http://localhost:8000/`.
 
 ## Notes
 - This is a portfolio demonstration. No real payments/orders are processed.
+=======
+# bnf
+https://farjanakhan2212.github.io/bnf/
+>>>>>>> a65b4b877fbbee2abc90f172c4823d933ac75cac
